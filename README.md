@@ -38,6 +38,4 @@
   <img src="https://streak-stats.demolab.com?user=rohank07&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/0e75b6/rohank07" alt="Contribution graph" width="100%" />
-</p>
+
